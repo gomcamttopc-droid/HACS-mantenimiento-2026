@@ -1,0 +1,15 @@
+USO EN CELULAR
+
+IPHONE:
+1. Descomprime el ZIP.
+2. Abre index.html en Safari.
+3. Pulsa Compartir.
+4. Selecciona “Agregar a pantalla de inicio”.
+5. La app funcionará como aplicación móvil.
+
+ANDROID:
+1. Abre index.html en Chrome.
+2. Menú ⋮
+3. “Agregar a pantalla principal”.
+
+La interfaz ya es responsive y funciona igual que en computadora.

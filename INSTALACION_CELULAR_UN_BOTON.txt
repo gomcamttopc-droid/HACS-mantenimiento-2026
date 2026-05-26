@@ -1,0 +1,31 @@
+APP HOSPITAL ANGELES CENTRO SUR - USO EN CELULAR CON UN BOTÓN
+
+OBJETIVO:
+Que la app funcione en iPhone, Android y computadora desde un enlace web, y después se pueda agregar a la pantalla de inicio como si fuera una app.
+
+PASO 1 - SUBIR A INTERNET:
+Para que funcione la cámara del QR en celular, la app debe estar publicada con HTTPS.
+
+Opción sencilla:
+1. Entrar a Netlify desde una computadora.
+2. Crear una cuenta gratuita.
+3. Arrastrar esta carpeta o ZIP a Netlify.
+4. Netlify genera un enlace web.
+5. Ese enlace será la app.
+
+PASO 2 - AGREGAR EN IPHONE:
+1. Abrir el enlace en Safari.
+2. Tocar el botón Compartir.
+3. Elegir “Agregar a pantalla de inicio”.
+4. Poner nombre: HACS Mantenimiento.
+5. Listo, quedará como app.
+
+PASO 3 - AGREGAR EN ANDROID:
+1. Abrir el enlace en Chrome.
+2. Tocar los tres puntos.
+3. Elegir “Agregar a pantalla principal” o “Instalar app”.
+4. Listo, quedará como app.
+
+IMPORTANTE:
+Esta versión guarda la información en el dispositivo/navegador.
+Si quieres que todos los celulares vean la misma información al mismo tiempo, se debe conectar a una base de datos en la nube como Firebase o Supabase.
